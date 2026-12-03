@@ -37,7 +37,7 @@ const snapshot = [
   ogImage="performance"
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: site.programName, path: '/teams/' }]}
   jsonLd={[
-    serviceLd({ name: site.programName, description, url, areaServed: [`${site.serviceArea.inPerson} (in person)`, `${site.serviceArea.virtual} (virtual)`] }),
+    serviceLd({ name: site.programName, description, url, areaServed: [site.serviceArea.virtual] }),
     faqLd(faq),
   ]}
 >
