@@ -15,7 +15,7 @@ export function organizationLd(siteUrl: string) {
     description: site.description,
     logo: abs(siteUrl, '/favicon.png'),
     founder: { '@type': 'Person', name: site.founder },
-    areaServed: [site.serviceArea.virtual],
+    areaServed: [site.serviceArea.inPerson, site.serviceArea.virtual],
     sameAs: liveSocials(),
   };
 }
