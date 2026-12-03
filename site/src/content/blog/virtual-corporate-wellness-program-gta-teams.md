@@ -1,51 +1,50 @@
 ---
-title: "A Virtual Corporate Wellness Program for GTA Teams: What It Can Look Like"
-description: "Explore how Habit Shift supports GTA teams with virtual fitness and nutrition coaching, team accountability and optional onsite sessions."
+title: "Habit Shift: A Virtual Corporate Wellness Program for GTA Teams"
+description: "Habit Shift gives teams shared goals, individual coaching and support in nutrition, training and recovery, shaped around company culture."
 pubDate: 2026-12-03T12:00:00-05:00
 author: Alejandro Rivas
 ---
 
-Work teams do not all share the same office, schedule or starting point. A corporate wellness program has to work for the people who are actually on the team, whether they are remote, hybrid or based in the Greater Toronto Area.
+A corporate wellness program should fit the people and culture of the organization. Habit Shift gives a team a shared goal and a common structure, while coaching each participant around their own needs, starting point and routine.
 
-Habit Shift is Aquam Fitness’s virtual corporate fitness and nutrition program for teams. It is designed to help employees build practical routines with coaching, accountability and shared activities. GTA organizations can also arrange onsite sessions for an additional cost agreed by both parties.
+Habit Shift is Aquam Fitness’s corporate fitness and nutrition program. It is built around three areas of support—nutrition, training and recovery—and three program pillars: performance, community and culture. The purpose is not to ask employees to do less. It is to give them tools and support to do more while crashing less.
 
-## Virtual by default, with an onsite option in the GTA
+## A shared goal, with individual coaching
 
-Teams can take part virtually from across Canada. Coaching uses the app, team group chat and video calls, so participants can engage without needing to commute to a shared location.
+The team takes part in a shared program, but each person’s coaching can reflect their own goals and circumstances. Employees have access to the Trainerize app, where they can engage with their coaching plan and check-ins. The program also includes setup calls, ongoing calls and a group chat where participants can ask questions and get support.
 
-For GTA employers who want some in-person interaction, onsite sessions can be discussed as an optional addition. The schedule and additional cost are agreed between the organization and Aquam Fitness before the onsite work begins.
+Nutrition, training and recovery all matter to how someone feels and functions day to day. Habit Shift creates space to work on those areas with guidance and accountability, while recognizing that each employee may need a different focus.
 
-This setup gives companies a way to include employees with different work arrangements while leaving room for in-person activity when it makes sense for the team.
+## Performance, community and culture
 
-## What happens during Habit Shift?
+The three pillars shape how the program works:
 
-Habit Shift starts with a 12-week program. Teams begin with at least eight participants. The program combines weekly coaching and accountability with team competitions and recurring reporting. Employees use the app and team communication spaces to follow the program and stay connected.
+- **Performance:** Practical coaching in nutrition, training and recovery to help participants build routines that support their work and life.
+- **Community:** Shared activities, group communication and encouragement that help people take part together.
+- **Culture:** A program experience adapted to the organization and the way its teams like to engage.
 
-The format is intended to help people work on repeatable fitness and nutrition habits over time. Participants may have different goals and routines, so the aim is to provide shared structure without assuming everyone needs the same plan.
+Competition can be part of the experience, but it is not one-size-fits-all. Leaderboards can be introduced at an agreed point in the program to add friendly motivation. How much competition is used depends on the company culture. It may look different between individuals or departments, and it can be kept lighter or made more active depending on what feels right for the team.
 
-Aquam Fitness has also used an eight-week pilot format with a smaller group before scaling participation. For an organization considering a program, the scope, participant count, schedule and any onsite sessions can be discussed in advance.
+The consistent part is support: a place to ask questions, regular coaching touchpoints and a shared framework people can participate in at a level that suits them.
 
-## Respecting employee privacy
+## How a program can be organized
 
-Employees’ individual health details are private. Employers receive team-level totals, rather than personal health information about individual participants. That distinction helps organizations understand overall participation and group-level progress while preserving each employee’s privacy.
+Habit Shift is structured as a 12-week program and teams start with at least eight participants. The exact schedule and cadence of check-ins and calls can be discussed with the organization during setup. Teams use the Trainerize app and group chat to stay connected between coaching conversations.
 
-Before a program begins, it is useful for the employer and coach to agree on what the reporting will include, who will receive it and how the program will be communicated to employees.
+Aquam Fitness has also run an eight-week pilot with a smaller group before expanding participation. An organization can discuss the team size, timeline, participation approach and reporting before deciding on the best starting format.
 
-## What employers can plan for
+## Virtual across Canada, with optional GTA onsite sessions
 
-When exploring a program, consider:
+Habit Shift is virtual by default and can support remote and hybrid teams across Canada. Organizations in the Greater Toronto Area can also discuss onsite sessions as an optional addition, for an extra cost agreed by both parties.
 
-- How many employees may participate
-- Whether your team is remote, hybrid or office-based
-- Which virtual meeting times are realistic
-- Whether you want to discuss optional GTA onsite sessions
-- What team-level reporting would be useful
-- How you will invite employees and explain the privacy approach
+This allows the core program to include employees across locations, while giving GTA teams the option to add in-person sessions if that suits their plans.
 
-The program starts with a conversation about these practical details. That makes it easier to decide whether the format can work for your organization and what a first 12 weeks could look like.
+## Support and privacy
 
-## Talk through a Habit Shift program for your team
+Employees can use the group chat to ask questions and get ongoing support. Individual health information remains private; employers receive team-level totals rather than personal health details about individual participants. The reporting approach can be discussed in advance so the organization understands what it will receive.
 
-Habit Shift is designed for teams that want guided fitness and nutrition support with a clear schedule and shared accountability. Virtual participation is available across Canada, and GTA onsite sessions may be arranged for an additional mutually agreed cost.
+## Talk through Habit Shift for your team
 
-Read more about [Habit Shift for corporate teams](/teams/) or [contact Aquam Fitness](/contact/) to discuss your team size, timing and goals.
+If your organization wants to help employees build sustainable routines around nutrition, training and recovery, Habit Shift provides a shared goal with individualized support. The program is shaped around performance, community and culture, with the level of competition adapted to how your team works together.
+
+Read more about [Habit Shift for corporate teams](/teams/) or [contact Aquam Fitness](/contact/) to discuss your team, goals and preferred program format.
