@@ -17,7 +17,7 @@
 - id: remote
   order: 4
   question: Do you work with remote or hybrid teams?
-  answer: Yes. The program is mostly virtual, delivered through a coaching app, a team group chat and video calls. For teams in the Greater Toronto Area, we can also run sessions at your office.
+  answer: Yes. Habit Shift is delivered virtually through a coaching app, a team group chat and video calls, so remote and hybrid teams can participate from anywhere in Canada.
 - id: levels
   order: 5
   question: What if our team has very different fitness levels?
