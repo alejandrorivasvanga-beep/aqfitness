@@ -1,5 +1,5 @@
 ---
-title: "Habit Shift: A Virtual Corporate Wellness Program for GTA Teams"
+title: "Workplace Wellness Isn’t a Perk. It’s a Business Decision."
 description: "Habit Shift gives teams shared goals, individual coaching and support in nutrition, training and recovery, shaped around company culture."
 pubDate: 2026-12-03T12:00:00-05:00
 author: Alejandro Rivas
