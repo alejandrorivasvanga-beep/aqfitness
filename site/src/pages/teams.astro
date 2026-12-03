@@ -23,7 +23,7 @@ assertContentReady([...stats, ...research], strictContent());
 
 const url = new URL('/teams/', Astro.site).href;
 const description =
-  'Habit Shift is a team fitness and nutrition program, starting at 12 weeks. Weekly accountability, team competition and a progress report for your company every 4 weeks.';
+  'Virtual corporate fitness and nutrition coaching for GTA teams, with optional onsite sessions in the Greater Toronto Area at a cost agreed by both parties.';
 
 const snapshot = [
   { value: '8+', label: 'participants per team. Bigger groups split into teams that compete.' },
@@ -32,7 +32,7 @@ const snapshot = [
 ];
 ---
 <BaseLayout
-  title="Habit Shift: team fitness and nutrition program"
+  title="Corporate wellness and team fitness in Toronto"
   description={description}
   ogImage="performance"
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: site.programName, path: '/teams/' }]}
