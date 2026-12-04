@@ -5,7 +5,9 @@ pubDate: 2026-12-03T12:00:00-05:00
 author: Alejandro Rivas
 ---
 
-Getting stronger and leaner after 35 does not mean giving up your social life, banning your favourite foods or living at the gym. Online fitness coaching for women can fit around your work, family and schedule, not the other way around.\n\nIf you have been struggling to lose weight while taking care of your career, family and everything else, and you keep putting yourself last, this is for you.
+Getting stronger and leaner after 35 does not mean giving up your social life, banning your favourite foods or living at the gym. Online fitness coaching for women can fit around your work, family and schedule, not the other way around.
+
+If you have been struggling to lose weight while taking care of your career, family and everything else, and you keep putting yourself last, this is for you.
 
 You deserve support, too. Working on your health is not selfish. When you make room for your own wellbeing, you can build the energy, confidence and routines that help you show up for the rest of your life. The goal is not to ask you to rearrange your whole life around fitness. It is to adapt the plan to your lifestyle.
 
