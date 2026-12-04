@@ -1,6 +1,6 @@
 ---
 title: "Workplace Wellness Isn’t a Perk. It’s a Business Decision."
-description: "Habit Shift gives teams shared goals, individual coaching and support in nutrition, training and recovery, shaped around company culture."
+description: "Habit Shift connects team coaching, employee check-ins and company KPIs to help organizations understand performance, engagement and culture."
 pubDate: 2026-12-03T12:00:00-05:00
 author: Alejandro Rivas
 ---
@@ -23,15 +23,19 @@ The three pillars shape how the program works:
 - **Community:** Shared activities, group communication and encouragement that help people take part together.
 - **Culture:** A program experience adapted to the organization and the way its teams like to engage.
 
-Competition can be part of the experience, but it is not one-size-fits-all. Leaderboards can be introduced at an agreed point in the program to add friendly motivation. How much competition is used depends on the company culture. It may look different between individuals or departments, and it can be kept lighter or made more active depending on what feels right for the team.
+Habit Shift includes a leaderboard. The amount and style of competition can vary, because different people, departments and company cultures respond to competition in different ways. The leaderboard gives the team a shared point of engagement, while the way it is used can be calibrated to suit the organization.
 
 The consistent part is support: a place to ask questions, regular coaching touchpoints and a shared framework people can participate in at a level that suits them.
 
-## How a program can be organized
+## Start with 12 weeks, then build from there
 
-Habit Shift is structured as a 12-week program and teams start with at least eight participants. The exact schedule and cadence of check-ins and calls can be discussed with the organization during setup. Teams use the Trainerize app and group chat to stay connected between coaching conversations.
+Habit Shift starts with a 12-week program and can continue beyond the initial 12 weeks. Teams start with at least eight participants. The schedule and cadence of check-ins and calls can be discussed with the organization during setup. Teams use the Trainerize app and group chat to stay connected between coaching conversations.
 
-Aquam Fitness has also run an eight-week pilot with a smaller group before expanding participation. An organization can discuss the team size, timeline, participation approach and reporting before deciding on the best starting format.
+## Connecting employee experience with company KPIs
+
+Habit Shift check-ins can gather self-reported information on areas such as performance and fatigue. Looking at those trends alongside company KPIs can help tell a fuller story about how the program is working for the organization—not only in performance, but also in engagement and how people are showing up day to day.
+
+The specific check-in questions and company measures should be agreed on with the organization. This gives the team a clear view of what will be considered and how the information will be summarized over time. These measures can provide useful context for decision-making; they do not, on their own, prove that a program caused a change in a business result.
 
 ## Virtual across Canada, with optional GTA onsite sessions
 
@@ -41,10 +45,10 @@ This allows the core program to include employees across locations, while giving
 
 ## Support and privacy
 
-Employees can use the group chat to ask questions and get ongoing support. Individual health information remains private; employers receive team-level totals rather than personal health details about individual participants. The reporting approach can be discussed in advance so the organization understands what it will receive.
+Employees can use the group chat to ask questions and get ongoing support. Individual health information remains private; employers receive team-level totals rather than personal health details about individual participants. The reporting approach, check-in measures and company KPIs can be discussed in advance so the organization understands what information will be considered and what it will receive.
 
 ## Talk through Habit Shift for your team
 
-If your organization wants to help employees build sustainable routines around nutrition, training and recovery, Habit Shift provides a shared goal with individualized support. The program is shaped around performance, community and culture, with the level of competition adapted to how your team works together.
+If your organization wants to help employees build sustainable routines around nutrition, training and recovery, Habit Shift provides a shared goal with individualized support. It combines performance, community and culture with a leaderboard and a way to consider employee check-in trends alongside company KPIs.
 
 Read more about [Habit Shift for corporate teams](/teams/) or [contact Aquam Fitness](/contact/) to discuss your team, goals and preferred program format.
