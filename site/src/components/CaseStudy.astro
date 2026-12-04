@@ -5,8 +5,8 @@ import { getCollection } from 'astro:content';
 const results = (await getCollection('pilot')).map((e) => e.data).sort((a, b) => a.order - b.order);
 ---
 <article class="case">
-  <p class="kicker">Habit Shift pilot, 2026</p>
-  <h3>From a 5-person pilot to 22 employees</h3>
+  <p class="kicker">Early Habit Shift results, 2026</p>
+  <h3>From an initial team of 5 to 22 employees</h3>
   <dl>
     {results.map((r) => (
       <div><dt>{r.value}</dt><dd>{r.label}</dd></div>
