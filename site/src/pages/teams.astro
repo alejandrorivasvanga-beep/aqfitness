@@ -23,7 +23,7 @@ assertContentReady([...stats, ...research], strictContent());
 
 const url = new URL('/teams/', Astro.site).href;
 const description =
-  'Habit Shift is a team fitness and nutrition program, starting at 12 weeks. Weekly accountability, team competition and a progress report for your company every 4 weeks.';
+  'Virtual corporate fitness and nutrition coaching for GTA teams, with optional onsite sessions in the Greater Toronto Area at a cost agreed by both parties.';
 
 const snapshot = [
   { value: '8+', label: 'participants per team. Bigger groups split into teams that compete.' },
@@ -32,12 +32,12 @@ const snapshot = [
 ];
 ---
 <BaseLayout
-  title="Habit Shift: team fitness and nutrition program"
+  title="Corporate wellness and team fitness in Toronto"
   description={description}
   ogImage="performance"
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: site.programName, path: '/teams/' }]}
   jsonLd={[
-    serviceLd({ name: site.programName, description, url, areaServed: [`${site.serviceArea.inPerson} (in person)`, `${site.serviceArea.virtual} (virtual)`] }),
+    serviceLd({ name: site.programName, description, url, areaServed: [`${site.serviceArea.inPerson} (optional onsite)`, `${site.serviceArea.virtual} (virtual)`] }),
     faqLd(faq),
   ]}
 >
@@ -46,6 +46,7 @@ const snapshot = [
     title={site.programName}
     lead="A team fitness and nutrition program, starting at 12 weeks, built on competition, structure and weekly accountability. It's not just a wellness initiative. It's a business strategy."
   >
+    <p class="service-note">Habit Shift is delivered virtually across Canada. GTA onsite sessions are available for an additional cost agreed by both parties.</p>
     <div class="btn-row">
       <a class="btn btn-primary btn-lg" href={bookingHref('discovery')}>Book a discovery call</a>
       <a class="btn btn-ghost btn-lg" href="/contact/?interest=teams">Send an inquiry</a>
@@ -156,6 +157,7 @@ const snapshot = [
 </BaseLayout>
 
 <style>
+  .service-note { max-width: 52ch; margin: -12px 0 24px; }
   .hero-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.05); }
   .narrow { max-width: 22ch; margin-bottom: 40px; }
   .intro { max-width: 760px; margin-bottom: 40px; }

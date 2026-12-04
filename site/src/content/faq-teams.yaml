@@ -8,16 +8,14 @@
   order: 2
   question: How much time does it take employees?
   answer: Weekly check-ins take under 5 minutes, and daily tasks fit around the workday. There's a 20-minute kickoff call the Friday before the program starts, and an optional 30-minute team Q&A every 4 weeks.
-  confirm: true
 - id: privacy
   order: 3
   question: Is individual health data shared with the company?
   answer: No. Your company sees team-level results, like participation, activity and self-reported energy, focus and productivity. Personal details such as body composition stay private between each employee and their coach.
-  confirm: true
 - id: remote
   order: 4
   question: Do you work with remote or hybrid teams?
-  answer: Yes. The program is mostly virtual, delivered through a coaching app, a team group chat and video calls. For teams in the Greater Toronto Area, we can also run sessions at your office.
+  answer: Yes. Habit Shift is delivered virtually through a coaching app, a team group chat and video calls, so remote and hybrid teams can participate from anywhere in Canada. For teams in the Greater Toronto Area, onsite sessions may be arranged for an additional cost agreed by both parties.
 - id: levels
   order: 5
   question: What if our team has very different fitness levels?
@@ -38,4 +36,3 @@
   order: 9
   question: What happens after the 12 weeks?
   answer: We review the results with you and recommend next steps. Many teams keep going to lock in the habits they've built.
-  confirm: true

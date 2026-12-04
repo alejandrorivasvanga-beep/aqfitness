@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Eat. Train. Live.',
   founder: 'Alejandro Rivas',
   description:
-    'Aquam Fitness helps companies build high-performing teams with a 12-week fitness and nutrition program, and coaches busy women over 30 one-on-one online.',
+    'Aquam Fitness helps companies build high-performing teams through a virtual 12-week fitness and nutrition program, with optional onsite sessions in the Greater Toronto Area, and coaches busy women over 35 one-on-one online.',
   email: 'info@aqfitness.ca',
   serviceArea: {
     inPerson: 'Greater Toronto Area',
