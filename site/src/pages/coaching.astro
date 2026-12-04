@@ -11,6 +11,7 @@ import TestimonialCard from '../components/TestimonialCard.astro';
 import FAQ from '../components/FAQ.astro';
 import CTASection from '../components/CTASection.astro';
 import CoachCard from '../components/CoachCard.astro';
+import Pillars from '../components/Pillars.astro';
 import { site, bookingHref } from '../config/site';
 import { serviceLd, faqLd } from '../lib/schema';
 import portrait from '../assets/photos/alejandro-portrait.jpg';
@@ -67,8 +68,8 @@ const description =
   <section class="section">
     <div class="wrap who">
       <div>
-        <h2>Built for moms who put everyone else first</h2>
-        <p class="lead">We work with professional child caregivers, aka momma bears. Women over 35 who have spent years taking care of everyone else and are finally ready to make themselves a priority, without giving up their social life or making fitness a second job.</p>
+        <h2>Built for professional and entrepreneur moms over 35</h2>
+        <p class="lead">We work with moms who have spent years taking care of everyone else and are ready to make themselves a priority, without giving up their social life or making fitness a second job.</p>
         <p>Maybe you've tried every diet out there, and they all worked… for a few weeks. Maybe you've been spinning your wheels, wondering why what used to work doesn't seem to work anymore.</p>
         <p>Either way, <strong>you're not starting from zero. You just haven't found an approach that works for your life yet.</strong></p>
         <p><strong>Ready to stop starting over? Let's get to work.</strong></p>
@@ -79,6 +80,16 @@ const description =
         </blockquote>
         <figcaption>Alejandro Rivas, founder and head coach</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="section surface">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Our coaching philosophy: performance, community and culture</h2>
+        <p class="lead">Every plan is individual. We build around training, nutrition and recovery, and adapt the coaching to your lifestyle.</p>
+      </div>
+      <Pillars />
     </div>
   </section>
 
